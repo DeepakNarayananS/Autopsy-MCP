@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "autopsyMcp": {
+      "type": "stdio",
+      "command": "C:\\Program Files\\Autopsy-4.23.0\\bin\\autopsy-mcp-stdio.exe"
+    }
+  }
+}
